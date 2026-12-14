@@ -1,4 +1,4 @@
-<p align="center"><img src="images/X-Cover.jpg" alt="تشكيلة فريق الأحلام" width="100%"></p>
+<p align="center"><img src="images/X-Cover-DreamTeam.png" alt="تشكيلة فريق الأحلام" width="100%"></p>
 
 <div dir="rtl">
 
